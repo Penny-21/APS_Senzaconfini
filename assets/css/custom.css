@@ -2072,3 +2072,153 @@ a[data-i18n="see_project_link"]:focus-visible {
     transform: none !important;
   }
 }
+
+/* ------------------------------------------------------------ */
+/* 20. TRANSPARENCY / PUBLIC FUNDING DISCLOSURE                  */
+/* Legge 124/2017 art. 1 commi 125+ — modules/trasparenza.html   */
+/* ------------------------------------------------------------ */
+.disclosure-intro {
+  margin-bottom: 2.25rem;
+}
+
+.disclosure-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 0.85rem;
+}
+
+.disclosure-eyebrow::before {
+  content: '';
+  width: 20px;
+  height: 1px;
+  background: var(--gold-deep);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.disclosure-lead {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--ink-soft);
+  margin: 0;
+  max-width: 62ch;
+}
+
+.disclosure-card {
+  background: var(--paper-raised);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 2.25rem 2rem;
+}
+
+.disclosure-heading {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 1.5rem;
+  color: var(--ink);
+  margin: 0 0 1.1rem;
+}
+
+.disclosure-body {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink-soft);
+  margin: 0;
+  max-width: 68ch;
+}
+
+/* The mandated funding statement — set apart so it reads as a formal notice */
+.disclosure-notice {
+  margin-top: 1.75rem;
+  padding: 1.25rem 1.4rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: var(--radius-sm);
+}
+
+.disclosure-notice-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 0.55rem;
+}
+
+.disclosure-notice-text {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--ink);
+  margin: 0;
+}
+
+.disclosure-footnote {
+  margin-top: 1.5rem;
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 62ch;
+}
+
+@media (max-width: 576px) {
+  .disclosure-card { padding: 1.5rem 1.25rem; }
+  .disclosure-heading { font-size: 1.25rem; }
+  .disclosure-notice { padding: 1rem 1.1rem; }
+}
+
+/* ------------------------------------------------------------ */
+/* 21. FOOTER FUNDING STATEMENT (site-wide)                      */
+/* ------------------------------------------------------------ */
+.footer-funding {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--line);
+}
+
+.footer-funding-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 0.5rem;
+}
+
+.footer.bg-light .footer-funding-text {
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: var(--ink-soft) !important;
+  margin: 0;
+  max-width: 88ch;
+}
+
+.footer.bg-light a.footer-funding-link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-deep) !important;
+  text-decoration: none !important;
+  border-bottom: 1px dashed var(--line);
+  transition: color var(--t-fast) var(--ease-smooth),
+              border-color var(--t-fast) var(--ease-smooth);
+}
+
+.footer.bg-light a.footer-funding-link:hover {
+  color: var(--gold) !important;
+  border-bottom-color: var(--gold);
+}
