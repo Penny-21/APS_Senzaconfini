@@ -36,13 +36,6 @@
     <priority>0.80</priority>
   </url>
 
-  <!-- Trasparenza — obblighi L. 124/2017 art. 1 commi 125+ -->
-  <url>
-    <loc>https://senzaconfiniaps.eu/modules/trasparenza</loc>
-    <lastmod>2026-09-16</lastmod>
-    <priority>0.60</priority>
-  </url>
-
   <!-- Documento PDF -->
   <url>
     <loc>https://senzaconfiniaps.eu/assets/PIF/PIF%20-%20APS%20SENZA%20CONFINI.pdf</loc>
