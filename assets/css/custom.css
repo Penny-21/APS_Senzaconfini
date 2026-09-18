@@ -2072,3 +2072,51 @@ a[data-i18n="see_project_link"]:focus-visible {
     transform: none !important;
   }
 }
+
+/* ------------------------------------------------------------ */
+/* 20. FOOTER FUNDING STATEMENT (site-wide)                      */
+/* Dicitura obbligatoria — L. 124/2017 / art. 72 D.lgs. 117/2017 */
+/* ------------------------------------------------------------ */
+.footer-funding {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px dashed var(--line);
+}
+
+.footer-funding-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 0.5rem;
+}
+
+.footer.bg-light .footer-funding-text {
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: var(--ink-soft) !important;
+  margin: 0;
+  max-width: 88ch;
+}
+
+.footer.bg-light a.footer-funding-link {
+  display: inline-block;
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-deep) !important;
+  text-decoration: none !important;
+  border-bottom: 1px dashed var(--line);
+  transition: color var(--t-fast) var(--ease-smooth),
+              border-color var(--t-fast) var(--ease-smooth);
+}
+
+.footer.bg-light a.footer-funding-link:hover {
+  color: var(--gold) !important;
+  border-bottom-color: var(--gold);
+}
