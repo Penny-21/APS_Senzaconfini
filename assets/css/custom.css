@@ -2120,3 +2120,57 @@ a[data-i18n="see_project_link"]:focus-visible {
   color: var(--gold) !important;
   border-bottom-color: var(--gold);
 }
+
+/* Center the main content on the requested pages without changing the navbar. */
+.centered-page #who-we-are,
+.centered-page #what-we-do,
+.centered-page #get-involved,
+.centered-page #navigation-section,
+.centered-page #team-members,
+.centered-page #about-us-info,
+.centered-page #adv-footer {
+  text-align: center;
+}
+
+.centered-page #what-we-do .wwd-card,
+.centered-page #get-involved .involve-card,
+.centered-page #team-members .member-card .card-body {
+  text-align: center;
+}
+
+.centered-page #get-involved .involve-card .d-flex {
+  justify-content: center;
+}
+
+.centered-page #get-involved .involve-steps {
+  text-align: center;
+}
+
+.centered-page #get-involved .involve-steps li {
+  padding-left: 0;
+}
+
+.centered-page #get-involved .involve-steps li::before {
+  position: static;
+  display: inline-flex;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+.centered-page #about-us-info .about-card-main .card-body > .d-flex {
+  justify-content: center;
+}
+
+.centered-page #about-us-info .about-text-large {
+  padding-left: 0 !important;
+  list-style-position: inside;
+}
+
+.centered-page #adv-footer .footer .row > div {
+  text-align: center;
+}
+
+.centered-page #adv-footer .footer-funding-text {
+  margin-right: auto;
+  margin-left: auto;
+}
